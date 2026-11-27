@@ -13,3 +13,13 @@ fecha,seccion_declarada,seccion_corregida,brigadista_codigo,nota
 2026-11-12,174,gps:175,,Dia 8: despues de las 12:15 el equipo cruzo a la 175. 20 de 22 visitas con GPS en ese horario. Mediana 41 m del borde contra 29 m de precision.
 2026-11-13,2876,gps:2874,B14,Dia 9: Alejandra Morales cruzo a la 2874 de 10:55 a 11:28. Mediana 108 m del borde contra 21 m de precision. Solo ella: las demas son ruido de frontera.
 2026-11-13,2874,gps:2876,,Dia 9: dos visitas en la 2876 declaradas 2874. 382 y 504 m del borde contra 18 m de precision.
+2026-11-18,219,gps:216,,Dia 11: Juan capturo 5 visitas como 219 estando en la 216. Unos 2 km de la 219 con 6 m de precision: error de seleccion.
+2026-11-19,185,gps:186,,Dia 12: una visita en la 186 declarada 185. 113 m del borde contra 43 m de precision.
+2026-11-19,216,gps:186,,Dia 12: una visita en la 186 declarada 216. 1030 m de la 216: seccion del dia anterior sin cambiar.
+2026-11-23,186,gps:181;189,,Dia 13: 31 visitas declaradas 186 (seccion del 19) hechas en la 181 y la 189. 565 a 1066 m de la 186.
+2026-11-23,181,gps:189;193,,Dia 13: despues de las 10:46 Alejandra Morales paso a la 189 y la 193. 29 visitas a 159-333 m del borde contra 19 m de precision.
+2026-11-23,176,gps:181,,Dia 13: 4 visitas en la 181 declaradas 176. Unos 480 m de la 176.
+2026-11-23,187,gps:181,,Dia 13: una visita en la 181 declarada 187. 330 m de la 187.
+2026-11-24,189,gps:190;176,,Dia 14: brigadas que cruzaron a la 190 entre 10:44 y 11:12 y dos visitas en la 176. Mediana 47 m del borde contra 22 m de precision.
+2026-11-24,188,gps:190,,Dia 14: una visita en la 190 declarada 188. 541 m de la 188.
+2026-11-26,212,gps:213,,Dia 16: brigadas que pasaron de Coyula (212) a la 213. 46 visitas con mediana 100 m del borde contra 20 m de precision.
