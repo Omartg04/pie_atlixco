@@ -23,3 +23,9 @@ fecha,seccion_declarada,seccion_corregida,brigadista_codigo,nota
 2026-11-24,189,gps:190;176,,Dia 14: brigadas que cruzaron a la 190 entre 10:44 y 11:12 y dos visitas en la 176. Mediana 47 m del borde contra 22 m de precision.
 2026-11-24,188,gps:190,,Dia 14: una visita en la 190 declarada 188. 541 m de la 188.
 2026-11-26,212,gps:213,,Dia 16: brigadas que pasaron de Coyula (212) a la 213. 46 visitas con mediana 100 m del borde contra 20 m de precision.
+2026-11-27,174,gps:173,B04,Dia 17: una visita en la 173 declarada 174 a las 10:07. 81 m del borde contra 23 m de precision. Las otras 30 visitas en 173 son ruido de frontera (mediana 9 m).
+2026-11-27,174,gps:173,B13,Dia 17: una visita en la 173 declarada 174 a las 10:10. 196 m del borde contra 23 m de precision.
+2026-11-27,174,gps:173,B15,Dia 17: una visita en la 173 declarada 174 a las 10:07. 197 m del borde contra 57 m de precision.
+2026-12-01,156,gps:159,,Dia 18: una visita en la 159 declarada 156. 4447 m de la 156: error de seleccion en la lista.
+2026-12-01,158,gps:159,,Dia 18: una visita en la 159 declarada 158. 1792 m de la 158: error de seleccion en la lista.
+2026-12-02,170,gps:158,,Dia 19: de 9:55 a 10:37 el equipo trabajo en la 158. 37 visitas con mediana 76 m del borde contra 20 m de precision; 27 a mas del doble de la precision. Solo destino 158.
