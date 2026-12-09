@@ -29,3 +29,10 @@ fecha,seccion_declarada,seccion_corregida,brigadista_codigo,nota
 2026-12-01,156,gps:159,,Dia 18: una visita en la 159 declarada 156. 4447 m de la 156: error de seleccion en la lista.
 2026-12-01,158,gps:159,,Dia 18: una visita en la 159 declarada 158. 1792 m de la 158: error de seleccion en la lista.
 2026-12-02,170,gps:158,,Dia 19: de 9:55 a 10:37 el equipo trabajo en la 158. 37 visitas con mediana 76 m del borde contra 20 m de precision; 27 a mas del doble de la precision. Solo destino 158.
+2026-12-07,185,gps:164,,Tarde 1: brigadas que cruzaron a la 164 al cierre (16:14-16:23). 5 visitas con mediana 62 m del borde contra 17 m de precision. Solo destino 164.
+2026-12-07,164,gps:185,,Tarde 1: 3 visitas en la 185 declaradas 164. Dos a 215-250 m del borde; una a 1 m (ruido) va con el poligono. Solo destino 185.
+2026-12-08,185,gps:169,,Tarde 2: 6 visitas en la 169 declaradas 185 (seccion del dia anterior sin cambiar). Mediana 2.4 km de la 185.
+2026-12-08,160,gps:169,,Tarde 2: 2 visitas en la 169 declaradas 160. 2.2 km de la 160: error de seleccion en la lista.
+2026-12-08,165,gps:169,,Tarde 2: una visita en la 169 declarada 165. 2.6 km de la 165: error de seleccion.
+2026-12-08,170,gps:169,,Tarde 2: una visita en la 169 declarada 170. 290 m del borde contra 13 m de precision.
+2026-12-08,169,gps:170,,Tarde 2: 2 visitas en la 170 al cierre (15:42-15:44). 44-51 m del borde contra 4-22 m de precision. Solo destino 170.
